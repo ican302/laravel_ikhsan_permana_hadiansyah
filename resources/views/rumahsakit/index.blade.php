@@ -120,7 +120,7 @@
         });
 
         // Edit - Buka Modal
-        $('.edit-btn').click(function() {
+        $(document).on('click', '.edit-btn', function() {
             $('#editId').val($(this).data('id'));
             $('#editNama').val($(this).data('nama'));
             $('#editAlamat').val($(this).data('alamat'));
@@ -144,7 +144,7 @@
         });
 
         // Hapus
-        $('.delete-btn').click(function() {
+        $(document).on('click', '.delete-btn', function() {
             if (confirm('Yakin ingin menghapus data ini?')) {
                 let id = $(this).data('id');
                 $.ajax({
